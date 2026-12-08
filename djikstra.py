@@ -45,14 +45,14 @@ def path_find(itterations, processed):
                 continue
             else:
                 inspecting['w'] = wordss[i-1]
-                print(keys[inspecting["w"]])
+                #print(keys[inspecting["w"]])
                 inspecting['l'] = n[inspecting['w']]
-                print(str(i) + str(inspecting))
+                #print(str(i) + str(inspecting))
                 inspected.append(inspecting.copy())
                 
     inspected[0]={'w':keys.index(END), "l":0}
+    inspected.append({'w':keys.index(START), "l":0})
 
-    print(inspected)
     for i in inspected:
         print(keys[i['w']])
 
